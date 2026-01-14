@@ -1,0 +1,152 @@
+/* ======================================================
+   VARIABLES DE COLOR 
+====================================================== */
+:root {
+  --fondo-ia-1: #eceffc;
+  --fondo-ia-2: #ced8fa;
+  --fondo-ia-3: #f5f7ff;
+  --fondo-ia-4: #afbff1;
+
+  --azul-principal: #327ef8;
+  --azul-suave: #dfe5fd;
+
+  --blanco: #ffffff;
+  --gris-texto: #194f9b;
+
+  --borde-datos: #bbc8fd;
+  --sombra: rgba(0, 0, 0, 0.12);
+}
+
+/* ======================================================
+   BODY – FONDO 
+====================================================== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* tipo de letra */
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    var(--fondo-ia-1),
+    var(--fondo-ia-2),
+    var(--fondo-ia-3)
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ======================================================
+   CONTENEDOR PRINCIPAL
+====================================================== */
+.dashboard-container {
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+  background-color: var(--blanco);
+  border-radius: 22px;
+
+  box-shadow: 0 20px 40px var(--sombra-elegante);
+}
+
+/* ======================================================
+   CABECERA
+====================================================== */
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: var(--azul-principal);
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+}
+
+/* ======================================================
+   RECUADRO DE DATOS DEL PACIENTE
+   (AQUÍ VA EL BORDE COMO EN LA IMAGEN 2)
+====================================================== */
+
+.resumen-perfil {
+  background-color: var(--blanco); /* BLANCO */
+  padding: 10px;
+  border-radius: 20px;
+  border: 3px solid var(--borde-datos);
+
+  /* Sombra sutil */
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.15);
+text-align: center;
+  margin-bottom: 35px;
+}
+
+
+/* ======================================================
+   FOTO DEL PACIENTE (SIN BORDE)
+====================================================== */
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  /* SIN BORDE */
+  margin-bottom: 15px;
+}
+
+/* ======================================================
+   FORMULARIO
+====================================================== */
+.form-opciones {
+  max-width: 500px;
+  margin: auto;
+
+  background-color: #f8faff;
+  padding: 25px;
+
+  border-radius: 18px;
+  border: 1px solid #e0e7ff;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: var(--gris-texto);
+}
+
+/* ======================================================
+   SELECTS
+====================================================== */
+select {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 10px;
+  border: 2px solid #c7d2fe;
+
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--azul-principal);
+  background-color: #eef2ff;
+}
+
+
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  /* ======================================================
+   tamaño de la foto de perfil
+====================================================== */
+  .foto-perfil {
+    width: 110px;
+    height: 110px;
+  }
+}
